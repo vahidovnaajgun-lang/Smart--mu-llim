@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Bot — Sağlamlıq və Zərərli Vərdişlər 3D Studiyası",
+  "description": "Şagirdlərin sağlamlığı və zərərli vərdişlərin fəsadları mövzusunda Dr. Bot ilə interaktiv 3D animasiyalı video təqdimat və AI ssenari studiyası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
